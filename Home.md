@@ -25,6 +25,8 @@
 - Netlify
 - どこぞのVPS
 
+## SGVのcanvas要素をpngとして保存するためには
+[SVGを画像化する | アシアルブログ](https://blog.asial.co.jp/1615)
 
 ## SNSでの共有
 
